@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router'
 import days from '../data/days.json'
 import { isOpen, openDate, formatDate } from '../lib/dates'
 
-// ✏️ [progress] import { useMarkSeen } from '../features/progress/useProgress'
+import { useMarkSeen } from '../features/progress/useProgress'
 
 // ✏️ [favorites] import StarButton from '../features/favorites/StarButton'
 
@@ -19,7 +19,7 @@ export default function DayPage() {
   const { id } = useParams()
   const day = days.find((d) => d.id === Number(id))
 
-  // ✏️ [progress] useMarkSeen(day && isOpen(day.id) ? day.id : null)
+  useMarkSeen(day && isOpen(day.id) ? day.id : null)
 
   if (!day) {
     return (
