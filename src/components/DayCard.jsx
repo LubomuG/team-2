@@ -2,12 +2,12 @@
 import { Link } from 'react-router'
 import { isOpen, openDate, formatDate } from '../lib/dates'
 
-// ✏️ [progress] import { useProgress } from '../features/progress/useProgress'
+import { useProgress } from '../features/progress/useProgress'
 
 export default function DayCard({ day }) {
   const open = isOpen(day.id)
 
-  // ✏️ [progress] const { isSeen } = useProgress()
+  const { isSeen } = useProgress()
 
   if (!open) {
     return (
@@ -25,7 +25,7 @@ export default function DayCard({ day }) {
       <span className="emoji">{day.emoji}</span>
       <span className="title">{day.title}</span>
 
-      {/* ✏️ [progress] {isSeen(day.id) && <span className="seen" title="Уже відкривали">✅</span>} */}
+      {isSeen(day.id) && <span className="seen" title="Уже відкривали">✅</span>}
     </Link>
   )
 }

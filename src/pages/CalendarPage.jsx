@@ -5,7 +5,7 @@ import { config } from '../config'
 
 // ✏️ [countdown] import Countdown from '../features/countdown/Countdown'
 
-// ✏️ [progress] import ProgressBar from '../features/progress/ProgressBar'
+import ProgressBar from '../features/progress/ProgressBar'
 
 // ✏️ [filter] import { useState } from 'react'
 // ✏️ [filter] import TypeFilter from '../features/filter/TypeFilter'
@@ -30,7 +30,7 @@ export default function CalendarPage() {
 
         {/* ✏️ [countdown] <Countdown /> */}
 
-        {/* ✏️ [progress] <ProgressBar total={days.length} /> */}
+        <ProgressBar total={days.length} />
       </div>
 
       <div className="tools">
