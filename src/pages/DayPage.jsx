@@ -7,7 +7,7 @@ import { useMarkSeen } from '../features/progress/useProgress'
 
 // ✏️ [favorites] import StarButton from '../features/favorites/StarButton'
 
-// ✏️ [quote] import QuoteOfDay from '../features/quote/QuoteOfDay'
+import QuoteOfDay from '../features/quote/QuoteOfDay'
 
 // ✏️ [game] import CatchSnow from '../features/game/CatchSnow'
 
@@ -52,7 +52,7 @@ export default function DayPage() {
       <h1>{day.title}</h1>
       {day.text ? <p className="day-text">{day.text}</p> : <p className="muted">Тут поки порожньо — це віконце ще чекає на свою людину ✏️</p>}
 
-      {/* ✏️ [quote] {day.type === 'quote' && <QuoteOfDay />} */}
+      {day.type === 'quote' && <QuoteOfDay />}
 
       {/* ✏️ [game] {day.type === 'game' && <CatchSnow />} */}
 
