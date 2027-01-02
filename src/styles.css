@@ -45,3 +45,22 @@ nav a.active { color: var(--gold); }
 .footer { text-align: center; color: var(--muted); padding: 24px; font-size: 14px; }
 input, textarea, select { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line); background: #0b1426; color: #fff; }
 input:focus, textarea:focus, select:focus { outline: none; border-color: var(--gold); }
+
+
+/* для компонента "CommitsPage */
+.commit {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 10px;
+}
+
+.commit summary {
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.commit p {
+    color: var(--muted);
+}
