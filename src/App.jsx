@@ -5,7 +5,7 @@ import CalendarPage from './pages/CalendarPage'
 import DayPage from './pages/DayPage'
 import TeamPage from './pages/TeamPage'
 
-// ✏️ [snow] import Snow from './features/snow/Snow'
+import Snow from './features/snow/Snow'
 
 // ✏️ [favorites] import FavoritesPage from './features/favorites/FavoritesPage'
 
@@ -22,7 +22,7 @@ export default function App() {
     <>
       <Header />
 
-      {/* ✏️ [snow] <Snow /> */}
+      {<Snow />}
 
       <main className="page">
         <Routes>

@@ -2,6 +2,8 @@
 // (окремі файли — щоб ваші pull request-и не конфліктували). Файли з _ на початку — приклади.
 import { config } from '../config'
 
+import GithubCommits from './CommitsPage'
+
 const files = import.meta.glob('../data/team/*.json', { eager: true, import: 'default' })
 const team = Object.entries(files)
   .filter(([path]) => !path.split('/').pop().startsWith('_'))
@@ -28,6 +30,8 @@ export default function TeamPage() {
           </div>
         ))}
       </div>
+
+        <GithubCommits />
 
       {/* ✏️ [activity] <Activity /> */}
     </section>
